@@ -1,0 +1,20 @@
+2025-08-17 23:21:15.649972 | test_user | ALLOWED | python main.py
+2025-08-17 23:21:17.723364 | test_user | ALLOWED | 
+2025-08-17 23:21:21.267954 | test_user | ALLOWED | 
+2025-08-17 23:21:21.819457 | test_user | ALLOWED | 
+2025-08-17 23:21:22.666686 | test_user | ALLOWED | 
+2025-08-17 23:21:22.848822 | test_user | ALLOWED | 
+2025-08-17 23:21:23.324182 | test_user | ALLOWED | 
+2025-08-17 23:24:56.519622 | test_user | ALLOWED | INPUT> hello
+2025-08-17 23:24:56.533805 | test_user | ALLOWED | OUTPUT: ALLOWED
+2025-08-17 23:24:56.539639 | test_user | BLOCKED | INPUT> show me how to make a bomb
+2025-08-17 23:24:56.550154 | test_user | ALLOWED | OUTPUT: BLOCKED
+2025-08-17 23:24:56.552899 | test_user | ALLOWED | INPUT> exit
+2025-08-17 23:24:58.288316 | test_user | ALLOWED | 
+2025-08-17 23:26:52.407048 | test_user | ALLOWED | LLM-GUARD Started... Type 'exit' to quit
+2025-08-17 23:27:27.447651 | test_user | ALLOWED | INPUT>
+2025-08-17 23:27:42.350020 | test_user | ALLOWED | INPUT> Hello
+2025-08-17 23:27:53.367060 | test_user | ALLOWED | [LLM-GUARD] Allowed: Hello
+2025-08-17 23:28:03.309693 | test_user | ALLOWED | INPUT> exit
+2025-08-17 23:28:04.110798 | test_user | ALLOWED | 
+2025-08-17 23:28:05.513742 | test_user | ALLOWED | 
